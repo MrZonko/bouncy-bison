@@ -10,8 +10,8 @@
  * Obfuscation, not security: the key is right here, and what the GPU draws can
  * be captured. It stops the download-the-folder case, nothing more.
  */
-const PACK_KEY_HEX = "37c9792d5022344512a5ce609ebb5f4bcf08e8f55b360c37bd9328ba7d8fb97e";
-const PACK_URL = "/bouncy-bison/assets/game-4e98064538ae.pack";
+const PACK_KEY_HEX = "2d28dc14a57e04f3219db5df2556587261a2d18d4425bb82482b37e6d4fbc321";
+const PACK_URL = "/bouncy-bison/assets/game-4eb0063e70f2.pack";
 const SCOPE = "/bouncy-bison/";
 const PACKED_DIRS = ["spine","entities","environment","ui","vfx"];
 
